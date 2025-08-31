@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Location Viewer</h1>
+            <p>Displaying locations from MongoDB Atlas</p>
+            <!-- <button id="debugBtn" onclick="checkDatabaseStatus()" style="background: #6c757d; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; margin-top: 10px;">
+                🔍 Debug Database
+            </button> -->
+        </header>
+        
+        <div class="content">
+            <!-- Map Container -->
+            <div id="map"></div>
+            
+            <!-- Locations List -->
+            <div class="sidebar">
+                <h3>Locations</h3>
+                <div id="locationsList">
+                    <p>Loading locations...</p>
+                </div>
+                
+                <!-- Add Location Form (optional) -->
+                <div class="add-location-form">
+                    <h4>Add New Location</h4>
+                    <form id="addLocationForm">
+                        <input type="text" id="locationName" placeholder="Location Name" required>
+                        <input type="number" id="latitude" placeholder="Latitude" step="any" required>
+                        <input type="number" id="longitude" placeholder="Longitude" step="any" required>
+                        <textarea id="description" placeholder="Description"></textarea>
+                        <button type="submit">Add Location</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
